@@ -1,2 +1,2 @@
 # Pop-Quiz
-A simple quiz app
+A simple vibe-coded quiz app
